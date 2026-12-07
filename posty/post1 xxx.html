@@ -1,20 +1,34 @@
 <!DOCTYPE html>
-<html>
+<html lang="pl">
   <head>
     <title>Post | S6 Addon</title>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="../style.css">
     <link rel="icon" href="../icona.ico">
   </head>
-  <body>
-  <header><script src="../headerek_post.js"></script></header>
-  <div class="post">
-    <h5></h5>
-	<h3 style="color:red"></h3>
-	<h1></h1>
-	<p></p>
-	<img src="../zdj/budowa/.jpg">
-  </div>
-  <iframe src="../footerek.html"></iframe>
+  <body class="post-page">
+    <header class="site-header">
+      <a class="brand" href="../index.html"><img src="../s6_add.jpg" alt=""><span>S6 <b>ADDON</b></span></a>
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a class="is-current" href="../index.html" aria-current="page">Główna</a>
+        <a href="../pobierz.html">Pobierz</a>
+        <a href="../informacje.html">Informacje</a>
+        <a href="../galeria.html">Galeria</a>
+      </nav>
+    </header>
+    <main class="post-content">
+      <a class="post-back" href="../index.html">← Powrót do strony głównej</a>
+      <p class="post-date"></p>
+      <p class="post-type"></p>
+      <h1></h1>
+      <p class="post-description"></p>
+      <div class="post-gallery">
+        <img src="../zdj/budowa/.jpg" alt="" loading="lazy" decoding="async">
+
+      </div>
+    </main>
+    <iframe class="site-footer-frame" src="../footerek.html" title="Stopka strony"></iframe>
+    <script src="../snieg.js" defer></script>
   </body>
 </html>

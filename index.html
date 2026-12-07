@@ -1,174 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pl">
-  <head>
-    <title>Główna | S6 Addon</title>
-    <meta charset="utf-8">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="icona.ico">
-  <style>
-    body {
-      background: #111111 url("zdj/ets2_20250404_203146_00.jpg") no-repeat 50% -5%;
-    }
-    table {
-      border-collapse:collapse;
-      text-align:center;
-      margin:auto;
-    }
-    table, th, td {
-      border: 1px solid white;
-      height:40px;
-      font-size:20px;
-      min-width:100px;
-    }
-    a {
-      color:white;
-    }
-    a:hover {
-      color: #AA2222;
-    }
-    #k_1 {
-      float:left;
-      width:33%;
-      background-color:#111111;
-      margin:auto;
-      height:120px;
-      overflow-x: auto;
-    }
-    #k_2 {
-      float:left;
-      width:33.99%;
-      background-color:#111111;
-      margin:auto;
-      height:120px;
-    }
-    #k_3 {
-      float:left;
-      width:33%;
-      background-color:#111111;
-      margin:auto;
-      height:120px;
-      font-size:30px;
-    }
-    .akt {
-      max-height:220px;
-    }
-
-/*Pasek postepu*/
-    #pasek_zew {
-      width:100%;
-      background-color:#aaaaaa;
-      height:30px;
-    }
-    #pasek_wew {
-      width:0%;
-      background-color:#ee0000;
-      height:30px;
-    }
-    .tekst_tlo {
-      background:rgba(255,255,255,0.6);
-      font-size:30px;
-    }
-  </style>
-  </head>
-<body>
-  <header><script src="headerek.js"></script></header>
-  <!--<div id="snow-container"></div><script src="snieg.js"></script>-->
-  
-  <center><br><span class="tekst_tlo" style="font-size:35px; color:black;">Witaj na stronie modyfikacji <b>S6 Addon 2</b> do Euro Truck Simulator 2</span></center><br><br>
-  
-  <img src="s6_add.jpg" width="400px" style="display:block; margin:0 auto;">
-  <br>
-  <!-- Ważne info -->
-  <center><span class="tekst_tlo" style="color:red"><b></b></span></center><br>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="S6 Addon 2 — mapa dróg Pomorza do Euro Truck Simulator 2.">
+  <title>Strona główna | S6 Addon 2</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icona.ico">
+</head>
+<body class="home-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="S6 Addon — strona główna">
+      <img src="s6_add.jpg" alt="">
+      <span>S6 <b>ADDON</b></span>
+    </a>
+    <nav class="main-nav" aria-label="Nawigacja główna">
+      <a class="is-current" href="index.html" aria-current="page">Główna</a>
+      <a href="pobierz.html">Pobierz</a>
+      <a href="informacje.html">Informacje</a>
+      <a href="galeria.html">Galeria</a>
+    </nav>
+  </header>
 
   <main>
-    <center><span class="tekst_tlo" style="color:black">Najnowsza wersja: 10.0.6 </span><a id="pobierz2" href="pobierz.html">Pobierz</a></center><br><br><br>
-    <!--<center><span class="tekst_tlo" style="color:black">Następna aktualizacja:</span></center><br>
-    <div style="height:auto; padding-top:10px; background-color:#111111">
-    <div id="k_1">
-    <table>
-      <tr>
-        <th>Wersja</th>
-        <th>Data wydania</th>
-      </tr>
-      <tr>
-        <td>10.0.5</td>
-        <td>26.06.2026   14:00</td>
-      </tr>
-    </table>
-    </div>
-
-    <div id="k_2">
-      <div id="pasek_zew">
-        <div id="pasek_wew"></div>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="zdj/ets2_20250404_203146_00.jpg" alt="Droga ekspresowa w S6 Addon" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> Modyfikacja do gry Euro Truck Simulator 2</p>
+        <h1 id="hero-title">S6 i drogi<br><em>Pomorza.</em></h1>
+        <p class="hero-copy">Rozbuduj swoją mapę ETS2 o trasę S6, przebudowany Koszalin, inne drogi i miasta północnej Polski.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="pobierz.html">Pobierz najnowszą wersję <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="version-chip"><span class="status-dot"></span><span class="version-label">Najnowsza wersja<strong>10.0.7</strong> Wydana 07.12.2026</span></div>
       </div>
-    <h2 style="text-align:center" id="pasek_wew_proc">90%</h2>
-    </div>
+    </section>
 
-    <div id="k_3">
-      <center>Do wydania:<b><div id="minutnik"></div></b></center>
-    </div>
-	</div>-->
+    <section class="updates section-wrap" aria-labelledby="updates-title">
+      <div class="section-heading">
+        <div><h2 id="updates-title">Najnowsze <em>aktualizacje</em></h2></div>
+      </div>
+      <div id="post-list" class="post-grid" aria-live="polite">
+        <p class="loading-note">Wczytuję wpisy…</p>
+        <article class="older-post-card">
+          <a href="posty/postold.html">
+            <span class="older-post-label">Archiwum aktualności</span>
+            <div>
+              <h3>Starsze wpisy</h3>
+              <p>Zobacz wcześniejsze informacje o wydaniach i postępach prac.</p>
+            </div>
+            <span class="older-post-link">Przejdź do archiwum <span aria-hidden="true">↗</span></span>
+          </a>
+        </article>
+      </div>
+    </section>
 
-    <div style="height:auto; background-color:#111111; padding-top:1px">
-	  <center><h1>Aktualności</h1></center>
-	
-	<!--<div class="akt">
-	  <img src="zdj/.jpg">
-      <h6></h6>
-      <h4 style="color:red"></h4><a href="posty/post1.html">
-      <h2></h2>
-      <p></p>
-    </a></div>-->
-
-    <div class="akt">
-	  <img src="zdj/ets2_20260625_191735_00.jpg">
-      <h6>26.06.2026</h6>
-      <h4 style="color:red">Wydanie</h4><a href="posty/post1.html">
-      <h2>Aktualizacja 10.0.5 jest już dostępna!</h2>
-      <p>26.06.2026 została udostępniona do ruchu droga S6 Słupsk - Leśnice...</p>
-    </a></div>
-
-	<div class="akt">
-	  <img src="zdj/ets2_20250404_203146_00.jpg">
-      <h6>10.04.2025</h6>
-      <h4 style="color:red">Wydanie</h4><a href="posty/post2.html">
-      <h2>Aktualizacja 10.0 jest już dostępna!</h2>
-      <p>S6 Addon wychodzi poza Zachodniopomorskie! Dzięki temu została dodana...</p>
-    </a></div>
-	
-	<div class="akt">
-	  <img src="zdj/budowa/ets2_20250207_195921_00.jpg">
-      <h6>12.02.2025</h6>
-      <h4 style="color:red">Stan prac</h4><a href="posty/post3.html">
-      <h2>v10.0 - 1</h2>
-      <p>Going east!</p>
-    </a></div>
-	
-	<div class="akt">
-	  <img src="zdj/ets2_20240913_202234_00.jpg">
-      <h6>27.09.2024</h6>
-      <h4 style="color:red">Wydanie</h4><a href="posty/post4.html">
-      <h2>Aktualizacja 9.1 jest już dostępna!</h2>
-      <p>W tej aktualizacja zostały przebudowane:<br>- DK11 i DW165 Koszalin -> Piła...</p>
-    </a></div>
-	
-	<div class="akt">
-	  <!--<img src="zdj/.jpg">-->
-      <h6>27.09.2024</h6>
-      <h4 style="color:red">Ogólne</h4><a href="posty/post5.html">
-      <h2>Mała aktualizacja strony</h2>
-      <p>Zmiana numerów dróg z tekstowych na obrazki w pobieralni oraz...</p>
-    </a></div>
-
-	<div class="akt" style="border:none; background:#111111">
-	  <center><a id="wiecej" href="posty/postold.html">Pokaż starsze</a></center>
-	</div>
-	</div>
+    <section class="home-cta" aria-label="Galeria modyfikacji">
+      <div><p class="eyebrow">Zobacz trasę z bliska</p><h2>Każda droga ma<br><em>swoją historię.</em></h2></div>
+      <div class="home-cta-actions">
+        <a class="button button-outline" href="galeria.html">Przejdź do galerii <span aria-hidden="true">↗</span></a>
+        <a class="button button-outline" href="informacje.html">Informacje o modyfikacji <span aria-hidden="true">↗</span></a>
+      </div>
+      <span class="cta-mark" aria-hidden="true">S6</span>
+    </section>
   </main>
 
-  <iframe src="footerek.html"></iframe>
-  <script>document.getElementById('pasek_wew').style.width = document.getElementById('pasek_wew_proc').innerText;</script>
-  <script src="script.js"></script>
+  <iframe class="site-footer-frame" src="footerek.html" title="Stopka strony"></iframe>
+  <script src="home.js" defer></script>
+  <script src="snieg.js" defer></script>
 </body>
 </html>

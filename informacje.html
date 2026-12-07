@@ -1,31 +1,90 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>Informacje | S6 Addon</title>
-    <meta charset="utf-8">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="icona.ico">
-	<style>
-	a {
-	color: white;
-	text-decoration: none;
-	font-weight: bold;
-	}
-	</style>
-  </head>
-  <body>
-  <header><script src="headerek.js"></script></header>
-  <!--<div id="snow-container"></div><script src="snieg.js"></script>-->
-    <center>
-    <!--<h2>Note: Jeżeli posiadasz garaż w Koszalinie kupiony przed wersją 8.1, to przed aktualizacją musisz go sprzedać. Inaczej gra nie wczyta zapisu!</h2><br>-->
-    <h3>Instalacja: Pobrany plik przenieś do (...)\Dokumenty\Euro Truck Simulator 2\mod i aktywuj w menedżerze modyfikacji w grze, ustawiając wyższy priorytet nad ProMods.</h3>
-    <p>Poland Rebuilding jest i będzie niekompatybilny!</p><br>
-    <!--<h2>Chcesz zgłosić błąd? <a id="ah" href="https://github.com/Roldzik/s6-addon/issues" target="_blank">Kliknij tu</a></h2><br>-->
-    <p>Zalecana kolejność modyfikacji:</p>
-    <img src="zdj/kolejnosc.png">
-    <p>Siatka drogowa na wersje 10.0.5:</p>
-    <img src="zdj/mapa_10.0.5.png">
-    </center>
-  <iframe src="footerek.html"></iframe>
-  </body>
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Instrukcja instalacji S6 Addon 2, kompatybilność, kolejność modów i siatka drogowa.">
+  <title>Informacje | S6 Addon 2</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icona.ico">
+</head>
+<body class="info-page">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="s6_add.jpg" alt=""><span>S6 <b>ADDON</b></span></a>
+    <nav class="main-nav" aria-label="Nawigacja główna">
+      <a href="index.html">Główna</a>
+      <a href="pobierz.html">Pobierz</a>
+      <a class="is-current" href="informacje.html" aria-current="page">Informacje</a>
+      <a href="galeria.html">Galeria</a>
+    </nav>
+  </header>
+
+  <main class="info-main">
+    <section class="info-intro">
+      <p class="eyebrow">Zanim ruszysz w trasę</p>
+      <h1>Informacje o <em>modyfikacji</em></h1>
+      <p>Instalacja, zgodność i materiały pomocne przy korzystaniu z S6 Addon 2.</p>
+    </section>
+
+    <section class="compatibility-panel" aria-labelledby="compat-title">
+      <div class="info-panel-heading">
+        <span class="info-number">00</span>
+        <div>
+          <p class="eyebrow">Ważne przed pobraniem</p>
+          <h2 id="compat-title">Kompatybilność</h2>
+        </div>
+      </div>
+      <div class="compatibility-notice incompatibility-notice">
+        <span class="notice-mark" aria-hidden="true">!</span>
+        <p><strong>Poland Rebuilding jest niekompatybilny z S6 Addon.</strong></p>
+      </div>
+      <div class="compatibility-notice requirements-notice">
+        <span class="notice-mark" aria-hidden="true">i</span>
+        <p>S6 Addon wymaga ProMods oraz tych samych dodatków DLC do mapy co ProMods.</p>
+      </div>
+      <p class="compatibility-footnote">Wymagane wersje ETS2 i ProMods znajdziesz przy każdej wersji na stronie <a href="pobierz.html">Pobierz</a>.</p>
+    </section>
+
+    <section class="info-panel installation-panel" aria-labelledby="install-title">
+      <div class="info-panel-heading">
+        <span class="info-number">01</span>
+        <div>
+          <p class="eyebrow">Szybka konfiguracja</p>
+          <h2 id="install-title">Instalacja</h2>
+        </div>
+      </div>
+      <ol class="install-steps">
+        <li><span class="step-number">1</span><div><h3>Pobierz plik</h3><p>Pobierz wybraną wersję S6 Addon ze strony <a href="pobierz.html">Pobierz</a>. Plik jest gotowy do użycia i ma rozszerzenie <code>.scs</code>.</p></div></li>
+        <li><span class="step-number">2</span><div><h3>Przenieś do folderu mod</h3><p>Skopiuj plik do folderu <code>Dokumenty\Euro Truck Simulator 2\mod</code>.</p></div></li>
+        <li><span class="step-number">3</span><div><h3>Aktywuj w grze</h3><p>Uruchom ETS2, otwórz Menedżer modów dla wybranego profilu i włącz S6 Addon.</p></div></li>
+        <li><span class="step-number">4</span><div><h3>Ustaw kolejność</h3><p>Umieść S6 Addon na liście aktywnych modów <strong>nad ProMods</strong>, zgodnie z poniższą grafiką, i zatwierdź zmiany.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="info-panel order-panel" aria-labelledby="order-title">
+      <div class="info-panel-heading">
+        <span class="info-number">02</span>
+        <div><p class="eyebrow">Menedżer modów ETS2</p><h2 id="order-title">Kolejność modów</h2></div>
+      </div>
+      <div class="info-image-link order-image">
+        <img src="zdj/kolejnosc.png" alt="Zalecana kolejność modów w Menedżerze modów Euro Truck Simulator 2" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <section class="info-panel road-grid-panel" aria-labelledby="road-grid-title">
+      <div class="info-panel-heading">
+        <span class="info-number">03</span>
+        <div><p class="eyebrow">Zakres mapy</p><h2 id="road-grid-title">Siatka drogowa</h2></div>
+      </div>
+      <p class="road-grid-version">Wersja 10.0.5</p>
+      <a class="info-image-link road-grid-image" href="zdj/mapa_10.0.5.png" target="_blank" rel="noopener" aria-label="Otwórz siatkę drogową wersji 10.0.5 w pełnym rozmiarze">
+        <img src="zdj/mapa_10.0.5.png" alt="Siatka dróg dostępnych w S6 Addon 2 w wersji 10.0.5" loading="lazy" decoding="async">
+        <span class="image-open-hint">Kliknij, aby powiększyć <span aria-hidden="true">↗</span></span>
+      </a>
+    </section>
+  </main>
+
+  <iframe class="site-footer-frame" src="footerek.html" title="Stopka strony"></iframe>
+  <script src="snieg.js" defer></script>
+</body>
 </html>

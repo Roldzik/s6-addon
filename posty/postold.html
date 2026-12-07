@@ -1,59 +1,76 @@
 <!DOCTYPE html>
-<html>
+<html lang="pl">
   <head>
     <title>Stare posty | S6 Addon</title>
     <meta charset="utf-8">
     <link rel="stylesheet" href="../style.css">
     <link rel="icon" href="../icona.ico">
   </head>
-  <body>
-  <header><script src="../headerek_post.js"></script></header>
-  <div style="height:auto; background-color:#111111" id="akt1">
+  <body class="post-page" id="top">
+  <header class="site-header">
+    <a class="brand" href="../index.html"><img src="../s6_add.jpg" alt=""><span>S6 <b>ADDON</b></span></a>
+    <nav class="main-nav" aria-label="Nawigacja główna">
+      <a class="is-current" href="../index.html" aria-current="page">Główna</a>
+      <a href="../pobierz.html">Pobierz</a>
+      <a href="../informacje.html">Informacje</a>
+      <a href="../galeria.html">Galeria</a>
+    </nav>
+  </header>
+  <main class="archive-content" id="akt1">
+    <div class="archive-heading"><a class="post-back" href="../index.html">← Powrót do strony głównej</a><p class="post-type">Archiwum aktualności</p><h1>Starsze wpisy</h1><p>Wcześniejsze informacje o wydaniach i postępach prac nad S6 Addon.</p></div>
 
-  <!--SZABLON<div class="akt">
-    <h6></h6>
-	<h4 style="color:red"></h4>
-	<h2></h2>
-	<p></p>
-  </div>-->
-  <div class="akt">
-    <h6>26.07.2024</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>v9.1 - 1</h2>
-	<p>W tej aktualizacji zostanie dodana budowa drogi S11 Bobolice - Szczecinek wraz z przebudową obwodnicy Szczecinka. Przy okazji, przebudowie ulegnie także DK11 (Bobolice - Podgaje) oraz DW165 (Koszalin - Bobolice).</p>
-	<img src="../zdj/budowa/ets2_20240725_205924_00.jpg">
-	<img src="../zdj/budowa/ets2_20240725_205939_00.jpg">
-	<img src="../zdj/budowa/ets2_20240725_205958_00.jpg">
-	<img src="../zdj/budowa/ets2_20240725_210014_00.jpg">
-	<img src="../zdj/budowa/ets2_20240725_210032_00.jpg">
-  </div>
+  <!-- Wpis postold: ten sam fragment HTML co wpis na stronie postN.html. -->
+  <article class="post-entry">
+    <p class="post-date">27.09.2024</p>
+    <p class="post-type">Ogólne</p>
+    <h1>Mała aktualizacja strony</h1>
+    <p class="post-description">Zmiana numerów dróg z tekstowych na obrazki w pobieralni oraz posortowanie galerii według kategorii.</p>
+  </article>
 
-  <div class="akt">
-    <h6>15.06.2024</h6>
-	<h4 style="color:red">Wydanie</h4>
-	<h2>Aktualizacja 9.0.1 jest już dostępna!</h2>
-	<p>Po 5 latach opóźnienia (2161 dni!) wreście doczekaliśmy się otwarcia obwodnicy Koszalina w ciągu S6 pomiędzy węzłami Koszalin Wschód a Sianów Wschód.<br>
+  <article class="post-entry">
+    <p class="post-date">26.07.2024</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>v9.1 - 1</h1>
+    <p class="post-description">W tej aktualizacji zostanie dodana budowa drogi S11 Bobolice - Szczecinek wraz z przebudową obwodnicy Szczecinka. Przy okazji, przebudowie ulegnie także DK11 (Bobolice - Podgaje) oraz DW165 (Koszalin - Bobolice).</p>
+    <div class="post-gallery">
+	<img src="../zdj/budowa/ets2_20240725_205924_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20240725_205939_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20240725_205958_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20240725_210014_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20240725_210032_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
+
+  <article class="post-entry">
+    <p class="post-date">15.06.2024</p>
+    <p class="post-type">Wydanie</p>
+    <h1>Aktualizacja 9.0.1 jest już dostępna!</h1>
+    <p class="post-description">Po 5 latach opóźnienia (2161 dni!) wreście doczekaliśmy się otwarcia obwodnicy Koszalina w ciągu S6 pomiędzy węzłami Koszalin Wschód a Sianów Wschód.<br>
 	Dodatkowo zaktualizowano OTO Park oraz przebudowę ul. Szczecińskiej.</p>
-	<img src="../zdj/ets2_20240613_204349_00.jpg">
-	<img src="../zdj/ets2_20240613_204442_00.jpg">
-	<img src="../zdj/ets2_20240613_204446_00.jpg">
-	<img src="../zdj/ets2_20240613_202855_00.jpg">
-  </div>
+    <div class="post-gallery">
+	<img src="../zdj/ets2_20240613_204349_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20240613_204442_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20240613_204446_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20240613_202855_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>30.03.2024</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>v9.0.1 - 1</h2>
-	<p>W oczekiwaniu na 1.50</p>
-	<img src="../zdj/budowa/ets2_20240329_181224_00.jpg">
-	<img src="../zdj/budowa/ets2_20240329_185924_00.jpg">
-  </div>
+  <article class="post-entry">
+    <p class="post-date">30.03.2024</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>v9.0.1 - 1</h1>
+    <p class="post-description">W oczekiwaniu na 1.50</p>
+    <div class="post-gallery">
+	<img src="../zdj/budowa/ets2_20240329_181224_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20240329_185924_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>11.12.2023</h6>
-	<h4 style="color:red">Wydanie</h4>
-	<h2>Aktualizacja 9.0 jest już dostępna!</h2>
-	<p>W tej aktualizacji doszło do przebudowy S6 pomiędzy Goleniowem a węzłem Bielice, węzłem Koszalin Wschód a Sianów Wschód. Odświeżono obwodnice Słupska oraz DK6 pomiędzy Koszalinem i Słupskiem.<br>
+  <article class="post-entry">
+    <p class="post-date">11.12.2023</p>
+    <p class="post-type">Wydanie</p>
+    <h1>Aktualizacja 9.0 jest już dostępna!</h1>
+    <p class="post-description">W tej aktualizacji doszło do przebudowy S6 pomiędzy Goleniowem a węzłem Bielice, węzłem Koszalin Wschód a Sianów Wschód. Odświeżono obwodnice Słupska oraz DK6 pomiędzy Koszalinem i Słupskiem.<br>
 	Otwarta została też S11 Koszalin - Bobolice.<br>
 	Przebudowie uległy także:<br>
 	- DW102 od węzła Kołobrzeg Wschód do Dziwnówka z przebudową części Dziwnówka<br>
@@ -61,98 +78,114 @@
 	- DW163 od skrzyżowania z DW112 do węzła Kołobrzeg Wschód<br>
 	- Połczyn - Zdrój<br>
 	- Odświeżenie placu w Biesiekierzu</p>
-	<p>Zaktualizowano remonty, m. in. budowa S6 Sianów - Słupsk</p><br>
-	<p>Ta aktualizacja prawdopodobnie będzie ostanią dużą aktualizacją. Plany na rozbudowę mam (DW167, DW172, Mielno), jednak są one mniej ważne do wykonania. Na ten moment wprowadzam przerwę w edytowaniu, na jak długo, to się okaże.<br>
+	<p class="post-description">Zaktualizowano remonty, m. in. budowa S6 Sianów - Słupsk</p><br>
+	<p class="post-description">Ta aktualizacja prawdopodobnie będzie ostanią dużą aktualizacją. Plany na rozbudowę mam (DW167, DW172, Mielno), jednak są one mniej ważne do wykonania. Na ten moment wprowadzam przerwę w edytowaniu, na jak długo, to się okaże.<br>
 	Dzięki za tą długą przygodę, która trwa prawie 4 lata!</p>
-	<p>Roldzik</p>
-	<img src="../zdj/ets2_20231210_191922_00.jpg">
-	<img src="../zdj/ets2_20231210_192135_00.jpg">
-	<img src="../zdj/ets2_20231210_192339_00.jpg">
-	<img src="../zdj/ets2_20231210_192551_00.jpg">
-	<img src="../zdj/ets2_20231210_192615_00.jpg">
-	<img src="../zdj/ets2_20231210_192459_00.jpg">
-  </div>
+	<p class="post-description">Roldzik</p>
+	<div class="post-gallery">
+	<img src="../zdj/ets2_20231210_191922_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20231210_192135_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20231210_192339_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20231210_192551_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20231210_192615_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20231210_192459_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>3.11.2023</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>v9.0 - 2</h2>
-	<p>S6</p>
-	<img src="../zdj/budowa/ets2_20231102_204049_00.jpg">
-	<img src="../zdj/budowa/ets2_20231102_204344_00.jpg">
-	<img src="../zdj/budowa/ets2_20231102_204415_00.jpg">
-	<img src="../zdj/budowa/ets2_20231102_204455_00.jpg">
-	<img src="../zdj/budowa/ets2_20231102_204126_00.jpg">
-  </div>
+  <article class="post-entry">
+    <p class="post-date">3.11.2023</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>v9.0 - 2</h1>
+    <p class="post-description">S6</p>
+    <div class="post-gallery">
+	<img src="../zdj/budowa/ets2_20231102_204049_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20231102_204344_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20231102_204415_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20231102_204455_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20231102_204126_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>13.10.2023</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>v9.0 - 1</h2>
-	<p>A oto pierwsze screeny z nadchodzącej wersji 9.0</p>
-	<img src="../zdj/budowa/ets2_20231012_204125_00.jpg">
-	<img src="../zdj/budowa/ets2_20231012_204140_00.jpg">
-	<img src="../zdj/budowa/ets2_20231012_204028_00.jpg">
-	<img src="../zdj/budowa/ets2_20231012_203914_00.jpg">
-  </div>
+  <article class="post-entry">
+    <p class="post-date">13.10.2023</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>v9.0 - 1</h1>
+    <p class="post-description">A oto pierwsze screeny z nadchodzącej wersji 9.0</p>
+    <div class="post-gallery">
+	<img src="../zdj/budowa/ets2_20231012_204125_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20231012_204140_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20231012_204028_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20231012_203914_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>09.09.2023</h6>
-	<h4 style="color:red">Wydanie</h4>
-	<h2>Aktualizacja 8.7 jest już dostępna!</h2>
-	<p>Główną nowością w tej aktualizacji jest przebudowa osiedla Unii Europejskiej oraz północnego odcinka S6.<br>
+  <article class="post-entry">
+    <p class="post-date">09.09.2023</p>
+    <p class="post-type">Wydanie</p>
+    <h1>Aktualizacja 8.7 jest już dostępna!</h1>
+    <p class="post-description">Główną nowością w tej aktualizacji jest przebudowa osiedla Unii Europejskiej oraz północnego odcinka S6.<br>
 	Przy okazji odświeżeniu uległo Jamno i ul. Mazowieckiego.</p>
-	<img src="../zdj/ets2_20230902_202123_00.jpg">
-	<img src="../zdj/ets2_20230902_202220_00.jpg">
-	<img src="../zdj/ets2_20230902_202951_00.jpg">
-	<img src="../zdj/ets2_20230902_202524_00.jpg">
-	<img src="../zdj/ets2_20230902_202543_00.jpg">
-	<img src="../zdj/ets2_20230902_202913_00.jpg">
-  </div>
+    <div class="post-gallery">
+	<img src="../zdj/ets2_20230902_202123_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20230902_202220_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20230902_202951_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20230902_202524_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20230902_202543_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20230902_202913_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>10.08.2023</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>v8.7 - 2</h2>
-    <img src="../zdj/budowa/ets2_20230810_211343_00.jpg">
-	<img src="../zdj/budowa/ets2_20230810_211350_00.jpg">
-	<img src="../zdj/budowa/ets2_20230810_211436_00.jpg">
-  </div>
+  <article class="post-entry">
+    <p class="post-date">10.08.2023</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>v8.7 - 2</h1>
+		<div class="post-gallery">
+    <img src="../zdj/budowa/ets2_20230810_211343_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20230810_211350_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20230810_211436_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>26.07.2023</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>v8.7 - 1</h2>
-	<p>Miało być 9.0, ale będzie 8.7</p>
-	<img src="../zdj/budowa/ets2_20230726_210041_00.jpg">
-	<img src="../zdj/budowa/ets2_20230726_210110_00.jpg">
-	<img src="../zdj/budowa/ets2_20230726_210125_00.jpg">
-  </div>
+  <article class="post-entry">
+    <p class="post-date">26.07.2023</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>v8.7 - 1</h1>
+    <p class="post-description">Miało być 9.0, ale będzie 8.7</p>
+    <div class="post-gallery">
+	<img src="../zdj/budowa/ets2_20230726_210041_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20230726_210110_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20230726_210125_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>10.07.2023</h6>
-	<h4 style="color:red">Wydanie</h4>
-	<h2>Aktualizacja 8.6.2 jest już dostępna!</h2>
-	<p>W tej aktualizacji zostaje udostępniony po trzech latach wiadukt na al. Monte Cassino<br>
+  <article class="post-entry">
+    <p class="post-date">10.07.2023</p>
+    <p class="post-type">Wydanie</p>
+    <h1>Aktualizacja 8.6.2 jest już dostępna!</h1>
+    <p class="post-description">W tej aktualizacji zostaje udostępniony po trzech latach wiadukt na al. Monte Cassino<br>
 	oraz wprowadzono drobne zmiany w Bobolicach w celu dostosowania terenów pod S11.</p>
-	<img src="../zdj/ets2_20230706_181206_00.jpg">
-	<img src="../zdj/ets2_20230630_200846_00.jpg">
-  </div>
+    <div class="post-gallery">
+	<img src="../zdj/ets2_20230706_181206_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20230630_200846_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>29.06.2023</h6>
-	<h4 style="color:red">Ogólne</h4>
-	<h2>Nowa strona</h2>
-	<p>Witam na nowej stronie S6 Addon! Strona napisana jest w 100% ręcznie.<br>
+  <article class="post-entry">
+    <p class="post-date">29.06.2023</p>
+    <p class="post-type">Ogólne</p>
+    <h1>Nowa strona</h1>
+    <p class="post-description">Witam na nowej stronie S6 Addon! Strona napisana jest w 100% ręcznie.<br>
         Stara strona (Wix) nie będzie dostępna i tylko ta strona będzie oficjalną.<br><br>
         Dzięki hostowaniu strony na Githubie jest możliwość zgłoszenia błędów modyfikacji/strony - link w zakładce "Informacje", tam tworzymy nowe "issue" oraz go opisujemy (mile widziane zdjęcie). Proszę na ten moment korzystać <b>tylko i wyłącznie</b> z tej strony.</p>
-  </div>
+    <div class="post-gallery">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>20.05.2023</h6>
-	<h4 style="color:red">Wydanie</h4>
-	<h2>Aktualizacja 8.6 jest już dostępna!</h2>
-	<ul>
+  <article class="post-entry">
+    <p class="post-date">20.05.2023</p>
+    <p class="post-type">Wydanie</p>
+    <h1>Aktualizacja 8.6 jest już dostępna!</h1>
+	<ul class="post-description">
     <li>Przebudowa północno-wschodniego Koszalina</li>
     - Nowe ulice: Wąwozowa<br>
     - Przebudowane ulice: 4 Marca, Fałata, Jana Pawła II, Al. Monte Cassino, Orląt Lwowskich, Piłsudskiego, Śniadeckich, Traugutta, Wańkowicza, Władysława IV<br>
@@ -161,40 +194,44 @@
     <li>Aktualizacja remontów</li>
     <li>Dostosowanie do wersji gry 1.47 oraz wersji ProMods 2.65 (uwaga na problemy przy MOPie obok Szczecina)</li>
     </ul>
-    <img src="../zdj/ets2_20230528_194629_00.jpg">
-    <img src="../zdj/ets2_20230528_194654_00.jpg">
-    <img src="../zdj/ets2_20230528_194824_00.jpg">
-  </div>
+	<div class="post-gallery">
+    <img src="../zdj/ets2_20230528_194629_00.jpg" loading="lazy" decoding="async">
+    <img src="../zdj/ets2_20230528_194654_00.jpg" loading="lazy" decoding="async">
+    <img src="../zdj/ets2_20230528_194824_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>23.04.2023</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>v8.6 - 1</h2>
-	<p>Work in progress!</p>
-    <img src="../zdj/budowa/ets2_20230423_194809_00.jpg">
-    <img src="../zdj/budowa/ets2_20230423_194727_00.jpg">
-    <img src="../zdj/budowa/ets2_20230423_194746_00.jpg">
-    <img src="../zdj/budowa/ets2_20230423_194844_00.jpg">
-  </div>
+  <article class="post-entry">
+    <p class="post-date">23.04.2023</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>v8.6 - 1</h1>
+    <p class="post-description">Work in progress!</p>
+    <div class="post-gallery">
+    <img src="../zdj/budowa/ets2_20230423_194809_00.jpg" loading="lazy" decoding="async">
+    <img src="../zdj/budowa/ets2_20230423_194727_00.jpg" loading="lazy" decoding="async">
+    <img src="../zdj/budowa/ets2_20230423_194746_00.jpg" loading="lazy" decoding="async">
+    <img src="../zdj/budowa/ets2_20230423_194844_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>19.04.2023</h6>
-	<h4 style="color:red">Ogólne</h4>
-	<h2>Nowa wersja strony (Archiwalne)</h2>
-	<p>Zmiany:</p>
+  <article class="post-entry">
+    <p class="post-date">19.04.2023</p>
+    <p class="post-type">Ogólne</p>
+    <h1>Nowa wersja strony (Archiwalne)</h1>
+    <p class="post-description">Zmiany:</p>
         <ul>
           <li>Nowa galeria: Mapgaleria! Umożliwia kliknięcie w punkt aby zobaczyć to miejsce w grze. Tłem jest obecna siatka dróg. Dostępna tylko na komputerach. Stara galeria pozostaje.</li>
           <li>Wszystko związane z DBus World jest przeniesione do zakładki MZK Koszalin</li>
           <li>W stopce strony dodany został link do starej wersji "Listy zmian" (Pobieralnia posiada historie zmian do v4.1 i tak zostanie, gdyż nie posiadam starszych wersji)</li>
         </ul>
-  </div>
+  </article>
   
-  <div class="akt">
-    <h6>21.02.2023</h6>
-	<h4 style="color:red">Wydanie</h4>
-	<h2>Aktualizacja 8.5 jest już dostępna!</h2>
-	<p>A w niej:</p>
-        <ul>
+  <article class="post-entry">
+    <p class="post-date">21.02.2023</p>
+    <p class="post-type">Wydanie</p>
+    <h1>Aktualizacja 8.5 jest już dostępna!</h1>
+    <p class="post-description">A w niej:</p>
+        <ul class="post-description">
           <li>DW167 do w. Zegrze Pomorskie wraz z nowymi, widokowymi miejscowościami: Konikowo, Świeszyno, Strzekęcino</li>
           <li>Plac budowy S11</li>
           <li>Nowe firmy w:</li>
@@ -206,35 +243,39 @@
           <li>Poprawiono i zmieniono mnóstwo drobnych rzeczy</li>
           <li>Aktualizacja remontów</li>
         </ul>
-  </div>
+  </article>
   
-  <div class="akt">
-    <h6>30.01.2023</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>v8.5 - 2</h2>
-	<p>DW 167 -> Połczyńska, Konikowo, Świeszyno, Strzekęcino</p>
-	<img src="../zdj/budowa/ets2_20230129_202123_00.jpg">
-	<img src="../zdj/budowa/ets2_20230129_202141_00.jpg">
-	<img src="../zdj/budowa/ets2_20230129_202216_00.jpg">
-	<img src="../zdj/budowa/ets2_20230129_202257_00.jpg">
-  </div>
+  <article class="post-entry">
+    <p class="post-date">30.01.2023</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>v8.5 - 2</h1>
+    <p class="post-description">DW 167 -> Połczyńska, Konikowo, Świeszyno, Strzekęcino</p>
+    <div class="post-gallery">
+	<img src="../zdj/budowa/ets2_20230129_202123_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20230129_202141_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20230129_202216_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20230129_202257_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>19.01.2023</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>v8.5 - 1</h2>
-	<p>A cóż to się tworzy?</p>
-	<img src="../zdj/budowa/ets2_20230118_191348_00.jpg">
-	<img src="../zdj/budowa/ets2_20230118_191412_00.jpg">
-	<img src="../zdj/budowa/ets2_20230118_191455_00.jpg">
-	<img src="../zdj/budowa/ets2_20230118_191532_00.jpg">
-  </div>
+  <article class="post-entry">
+    <p class="post-date">19.01.2023</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>v8.5 - 1</h1>
+    <p class="post-description">A cóż to się tworzy?</p>
+    <div class="post-gallery">
+	<img src="../zdj/budowa/ets2_20230118_191348_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20230118_191412_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20230118_191455_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20230118_191532_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>06.12.2022</h6>
-	<h4 style="color:red">Wydanie</h4>
-	<h2>Aktualizacja 8.4 jest już dostępna!</h2>
-	<p>Z lekkim poślizgiem, wydaję v8.4! A w niej:</p>
+  <article class="post-entry">
+    <p class="post-date">06.12.2022</p>
+    <p class="post-type">Wydanie</p>
+    <h1>Aktualizacja 8.4 jest już dostępna!</h1>
+    <p class="post-description">Z lekkim poślizgiem, wydaję v8.4! A w niej:</p>
 	<ul>
 	  <li>Przebudowa północno-zachodniego Koszalina</li>
 	  <li>Przebudowa strefy ekonomicznej</li>
@@ -242,94 +283,105 @@
 	  <li>Aktualizacja remontów</li>
 	  <li>Dostosowanie do 1.46</li>
 	</ul>
-        <p>Po więcej zdjęć zapraszam do galerii</p>
-        <p>Miłej jazdy!</p>
-	<img src="../zdj/ets2_20221205_203431_00.jpg">
-	<img src="../zdj/ets2_20221205_203457_00.jpg">
-	<img src="../zdj/ets2_20221205_204406_00.jpg">
-  </div>
+        <p class="post-description">Po więcej zdjęć zapraszam do galerii</p>
+        <p class="post-description">Miłej jazdy!</p>
+		<div class="post-gallery">
+	<img src="../zdj/ets2_20221205_203431_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20221205_203457_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/ets2_20221205_204406_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>27.11.2022</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>v8.4 - 4</h2>
-	<p>A teraz pora na S6!</p>
-	<img src="../zdj/budowa/ets2_20221126_214851_00.jpg">
-	<img src="../zdj/budowa/ets2_20221126_214820_00.jpg">
-  </div>
+  <article class="post-entry">
+    <p class="post-date">27.11.2022</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>v8.4 - 4</h1>
+    <p class="post-description">A teraz pora na S6!</p>
+    <div class="post-gallery">
+	<img src="../zdj/budowa/ets2_20221126_214851_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20221126_214820_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>22.11.2022</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>v8.4 - 3</h2>
-	<p>Koszalin na ukończeniu, pozostaje teren wokół</p>
-        <p>Przypominam, że przy postępie 90% ukaże się lista zmian tej wersji</p>
-	<img src="../zdj/budowa/ets2_20221121_194640_00.jpg">
-	<img src="../zdj/budowa/ets2_20221121_194655_00.jpg">
-	<img src="../zdj/budowa/ets2_20221121_194850_00.jpg">
-	<img src="../zdj/budowa/ets2_20221121_194713_00.jpg">
-  </div>
+  <article class="post-entry">
+    <p class="post-date">22.11.2022</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>v8.4 - 3</h1>
+    <p class="post-description">Koszalin na ukończeniu, pozostaje teren wokół</p>
+        <p class="post-description">Przypominam, że przy postępie 90% ukaże się lista zmian tej wersji</p>
+		<div class="post-gallery">
+	<img src="../zdj/budowa/ets2_20221121_194640_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20221121_194655_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20221121_194850_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20221121_194713_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>6.11.2022</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>v8.4 - 2</h2>
-	<p>Cóż, trochę czasu minęło więc pora na screeny z nadchodzącej wersji 8.4!</p>
-	<img src="../zdj/budowa/ets2_20221105_202007_00.jpg">
-	<img src="../zdj/budowa/ets2_20221105_202206_00.jpg">
-	<img src="../zdj/budowa/ets2_20221105_201917_00.jpg">
-  </div>
+  <article class="post-entry">
+    <p class="post-date">6.11.2022</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>v8.4 - 2</h1>
+    <p class="post-description">Cóż, trochę czasu minęło więc pora na screeny z nadchodzącej wersji 8.4!</p>
+    <div class="post-gallery">
+	<img src="../zdj/budowa/ets2_20221105_202007_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20221105_202206_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20221105_201917_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>16.10.2022</h6>
-	<h4 style="color:red">Stan prac</h4>
-	<h2>Plany przyszłościowe oraz v8.4 - 1</h2>
-	<p>Po kolejnej przerwie wracam do tworzenia nowych aktualizacji. A mam ciekawe plany na nie:<br>
+  <article class="post-entry">
+    <p class="post-date">16.10.2022</p>
+    <p class="post-type">Postęp prac</p>
+    <h1>Plany przyszłościowe oraz v8.4 - 1</h1>
+    <p class="post-description">Po kolejnej przerwie wracam do tworzenia nowych aktualizacji. A mam ciekawe plany na nie:<br>
 	- 8.4 - wyd. listopad - przebudowa strefy ekonomicznej, os. Morskie. Aktualizacja S6 i S11<br>
 	- 8.5 - wyd. grudzień - S11 Koszalin Zachód - Bobolice (w budowie), DW167 do w. Zegrze na S11<br>
 	- 8.6 - wyd. jak otworzą wiadukt na Al. Monte Cassino - przebudowa ul. Fałata, Monte Cassino, Władysława IV, (Mazowieckiego)<br>
 	- 8.7 - przebudowa os. Unii Europejskiej<br>
 	Plany dość ambitne patrząc wstecz na ten rok, terminy podane orientacyjnie, radzę się nimi nie sugerować!<br>
 	To tyle, a przy okazji zdjęcia z postępu prac...</p>
-	<img src="../zdj/budowa/ets2_20221015_202055_00.jpg">
-	<img src="../zdj/budowa/ets2_20221015_202427_00.jpg">
-	<img src="../zdj/budowa/ets2_20221015_202446_00.jpg">
-  </div>
+    <div class="post-gallery">
+	<img src="../zdj/budowa/ets2_20221015_202055_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20221015_202427_00.jpg" loading="lazy" decoding="async">
+	<img src="../zdj/budowa/ets2_20221015_202446_00.jpg" loading="lazy" decoding="async">
+      </div>
+  </article>
   
-  <div class="akt">
-    <h6>5.08.2022</h6>
-	<h4 style="color:red">Wydanie</h4>
-	<h2>Aktualizacja 8.3 jest już dostępna!</h2>
-	<p>Główne nowości tej aktualizacji to nowa miejscowość Biesiekierz, która pojawiła się wraz z przebudową DW112 oraz odświeżenie DW163.</p>
-  </div>
+  <article class="post-entry">
+    <p class="post-date">5.08.2022</p>
+    <p class="post-type">Wydanie</p>
+    <h1>Aktualizacja 8.3 jest już dostępna!</h1>
+    <p class="post-description">Główne nowości tej aktualizacji to nowa miejscowość Biesiekierz, która pojawiła się wraz z przebudową DW112 oraz odświeżenie DW163.</p>
+  </article>
   
-  <div class="akt">
-    <h6>02.08.2022</h6>
-	<h4 style="color:red">Ogólne</h4>
-	<h2>Nowa wersja strony (Archiwalne)</h2>
-	<p>Nowości:<br>
+  <article class="post-entry">
+    <p class="post-date">02.08.2022</p>
+    <p class="post-type">Ogólne</p>
+    <h1>Nowa wersja strony (Archiwalne)</h1>
+    <p class="post-description">Nowości:<br>
 	- Aktualności<br>
 	- Galeria (nowe zdjęcia)<br>
 	- Nowy wygląd<br>
 	- Optymalizacja strony na urządzenia mobilne<br>
 	- Przygotowanie pod przyszłe aktualizacje<br>
 	- Możliwa optymalizacja</p>
-  </div>
+  </article>
   
-  <div class="akt">
-    <h6>02.08.2022</h6>
-	<h4 style="color:red">Ogólne</h4>
-	<h2>Witam! (Archiwalne)</h2>
-	<p>Dzisiaj nadszedł czas (w końcu) na "Aktualności"!<br>
+  <article class="post-entry">
+    <p class="post-date">02.08.2022</p>
+    <p class="post-type">Ogólne</p>
+    <h1>Witam! (Archiwalne)</h1>
+    <p class="post-description">Dzisiaj nadszedł czas (w końcu) na "Aktualności"!<br>
 	Zwlekałem z tym bardzo długo, wiedząc ile można by było wstawić tutaj postów.<br><br>
 	Ale przejdźmy do rzeczy, czyli co będzie się tu pojawiać:<br>
 	- postępy prac nad modyfikacją<br>
 	- inne ważne informacje dotyczące modyfikacji<br>
 	- aktualizacje strony<br>
 	- jeszcze inne rzeczy</p>
-  </div>
-  <center><a id="wiecej" href="#" style="width:13px">^</a></center>
-  </div>
-  <iframe src="../footerek.html"></iframe>
+  </article>
+  <a class="archive-top" href="#top">Wróć na górę ↑</a>
+  </main>
+  <iframe class="site-footer-frame" src="../footerek.html" title="Stopka strony"></iframe>
+  <script src="../snieg.js" defer></script>
   </body>
 </html>

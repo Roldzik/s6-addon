@@ -1,19 +1,45 @@
 <!DOCTYPE html>
-<html>
+<html lang="pl">
   <head>
     <title>Post | S6 Addon</title>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="../style.css">
     <link rel="icon" href="../icona.ico">
   </head>
-  <body>
-  <header><script src="../headerek_post.js"></script></header>
-  <div class="post">
-    <h5>27.09.2024</h5>
-	<h3 style="color:red">Ogólne</h3>
-	<h1>Mała aktualizacja strony</h1>
-	<p>Zmiana numerów dróg z tekstowych na obrazki w pobieralni oraz posortowanie galerii według kategorii.</p>
-  </div>
-  <iframe src="../footerek.html"></iframe>
+  <body class="post-page">
+    <header class="site-header">
+      <a class="brand" href="../index.html"><img src="../s6_add.jpg" alt=""><span>S6 <b>ADDON</b></span></a>
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a class="is-current" href="../index.html" aria-current="page">Główna</a>
+        <a href="../pobierz.html">Pobierz</a>
+        <a href="../informacje.html">Informacje</a>
+        <a href="../galeria.html">Galeria</a>
+      </nav>
+    </header>
+    <main class="post-content">
+      <a class="post-back" href="../index.html">← Powrót do strony głównej</a>
+      <p class="post-date">27.09.2024</p>
+      <p class="post-type">Wydanie</p>
+      <h1>Aktualizacja 9.1 jest już dostępna!</h1>
+      <p class="post-description">W tej aktualizacja zostały przebudowane:<br>
+	- DK11 i DW165 Koszalin -> Piła (w tym obwodnica Szczecinka S11)<br>
+	- DK25 Bobolice -> Biały Bór<br>
+	- DK10 i DK11 Obwodnica Piły.<br>
+	Dodatkowo została otwarta DK11 Podgaje -> Piła.<br>
+	W ramach aktualizacji remontów zmianie uległy ul. Chałubińskiego, Szczecińska (wraz z nową ulicą Ekonomiczną, ukryta) i Włoska, budowa S6 Sianów -> Słupsk oraz skrzyżowanie DW163 z DW152.<br><br>
+	W związku z zakończeniem wsparcia dodatku na linie autobusowe, mapa w wersji 9.1 ulegnie zmianie. Niektóre drogi (zwłaszcza te o mniejszym znaczeniu) zostaną oznaczone jako sekretne. Na mapie pozostaną przede wszystkim główne ulice miasta.</p>
+      <div class="post-gallery">
+        <img src="../zdj/ets2_20240913_204824_00.jpg" alt="ets2 20240913 204824 00" loading="lazy" decoding="async">
+        <img src="../zdj/ets2_20240913_205803_00.jpg" alt="ets2 20240913 205803 00" loading="lazy" decoding="async">
+        <img src="../zdj/ets2_20240913_202708_00.jpg" alt="ets2 20240913 202708 00" loading="lazy" decoding="async">
+        <img src="../zdj/ets2_20240913_205110_00.jpg" alt="ets2 20240913 205110 00" loading="lazy" decoding="async">
+        <img src="../zdj/ets2_20240913_210653_00.jpg" alt="ets2 20240913 210653 00" loading="lazy" decoding="async">
+        <img src="../zdj/ets2_20240913_205851_00.jpg" alt="ets2 20240913 205851 00" loading="lazy" decoding="async">
+
+      </div>
+    </main>
+    <iframe class="site-footer-frame" src="../footerek.html" title="Stopka strony"></iframe>
+    <script src="../snieg.js" defer></script>
   </body>
 </html>

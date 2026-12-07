@@ -5,34 +5,44 @@
     <meta charset="utf-8">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="icona.ico">
+    <style>
+      .mzk-changes {
+        padding: 28px clamp(20px, 6vw, 90px) 50px;
+      }
+      .mzk-changes h1 {
+        margin: 24px 0 8px;
+        color: #f3f1ef;
+      }
+      .mzk-changes h3 {
+        color: #aaa7a5;
+        font-weight: normal;
+      }
+      .mzk-changes ul {
+        padding-left: 24px;
+        color: #fff;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+      .mzk-changes li {
+        margin: 4px 0;
+      }
+      .mzk-changes #ul1 {
+        font-size: 18px;
+      }
+      .mzk-changes #li1 {
+        color: #fff;
+        font-size: 18px;
+      }
+    </style>
   </head>
-  <body>
-  <header>
-    <center>
-      <h1 style="font-size:40px"><img src="s6_add.jpg" height="50px" align="center" style="padding-right:20px"><i>S6 Addon 2</i></h1>
-    </center>
-    <nav>
-      <ul>
-        <li><a id="ah" href="index.html">Strona główna</a></li>
-        <li><a id="ah" href="pobierz.html">Pobierz</a></li>
-        <li><a id="ah" href="informacje.html">Informacje</a></li>
-        <li><a id="ah" href="galeria.html">Galeria</a></li>
-        <li><a id="a1">Inne</a>
-		  <div class="submenu">
-          <a id="ah">MZK Koszalin (end)</a>
-            <ul>
-              <li><a id="ah" href="mzk_info.html">Informacje i pobieralnia</a></li>
-            </ul>
-            <ul>
-              <li><a id="a1" href="mzk_zmiany.html">Zmiany</a></li>
-            </ul>
-		  <ul><a id="ah" href="koszalin.html" style="font-size:5px">.</a></ul>
-		  </div>
-        </li>
-      </ul>
+  <body class="mzk-page">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="s6_add.jpg" alt=""><span>S6 <b>ADDON</b></span></a>
+    <nav class="main-nav" aria-label="Nawigacja główna">
+      <a href="index.html">Główna</a><a href="pobierz.html">Pobierz</a><a href="informacje.html">Informacje</a><a href="galeria.html">Galeria</a>
     </nav>
   </header>
-
+  <main class="mzk-changes">
   <h1>8.6</h1>
     <h3>1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, PKS</h3>
     <ul id="ul1">
@@ -101,6 +111,8 @@
       <li id="li1">Pierwsze wydanie</li>
   </ul>
 
-  <iframe src="footerek.html"></iframe>
+  </main>
+  <iframe class="site-footer-frame" src="footerek.html" title="Stopka strony"></iframe>
+  <script src="snieg.js" defer></script>
   </body>
 </html>

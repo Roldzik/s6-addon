@@ -6,6 +6,29 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="icona.ico">
   <style>
+    .mzk-page main {
+      padding: 28px 20px 50px;
+      text-align: center;
+    }
+    .mzk-page h1.notice {
+      color: #ff3038;
+    }
+    .mzk-page .mzk-photo {
+      max-width: min(100%, 700px);
+      height: auto;
+      border: 5px solid gray;
+    }
+    .mzk-page #pobierz2 {
+      display: inline-block;
+      padding: 8px 15px;
+      background: #990000;
+      color: #fff;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .mzk-page #pobierz2:hover {
+      background: #f00;
+    }
     #a10 {
       color:#aaccff;
       text-decoration: none;
@@ -20,34 +43,15 @@
     }
   </style>
   </head>
-  <body>
-  <header>
-    <center>
-      <h1 style="font-size:40px"><img src="s6_add.jpg" height="50px" align="center" style="padding-right:20px"><i>S6 Addon 2</i></h1>
-    </center>
-    <nav>
-      <ul>
-        <li><a id="ah" href="index.html">Strona główna</a></li>
-        <li><a id="ah" href="pobierz.html">Pobierz</a></li>
-        <li><a id="ah" href="informacje.html">Informacje</a></li>
-        <li><a id="ah" href="galeria.html">Galeria</a></li>
-        <li><a id="a1">Inne</a>
-		  <div class="submenu">
-          <a id="ah">MZK Koszalin (end)</a>
-            <ul>
-              <li><a id="a1" href="mzk_info.html">Informacje i pobieralnia</a></li>
-            </ul>
-            <ul>
-              <li><a id="ah" href="mzk_zmiany.html">Zmiany</a></li>
-            </ul>
-		  <ul><a id="ah" href="koszalin.html" style="font-size:5px">.</a></ul>
-		  </div>
-        </li>
-      </ul>
+  <body class="mzk-page">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="s6_add.jpg" alt=""><span>S6 <b>ADDON</b></span></a>
+    <nav class="main-nav" aria-label="Nawigacja główna">
+      <a href="index.html">Główna</a><a href="pobierz.html">Pobierz</a><a href="informacje.html">Informacje</a><a href="galeria.html">Galeria</a>
     </nav>
   </header>
-    <center>
-	<h1 style="color:red">Od wersji 9.0.1 dodatek nie jest wspierany</h1><br><br>
+  <main>
+	<h1 class="notice">Od wersji 9.0.1 dodatek nie jest wspierany</h1><br><br>
 	
     <h2>Modyfikacja wspiera dodatek DBus World, który umożliwia wykonywanie kursów autobusem z rozkładem jazdy.</h2>
     <h3>Do działania dodatku na linie autobusowe wymagany jest DBus World Client dostępny<a id="a10" href="https://dbusworld.com/" target="_blank"> tutaj</a>.</h3><br>
@@ -57,8 +61,9 @@
     <h2>9.0 (02.09) <a id="pobierz2" href="https://drive.google.com/file/d/1NvhISXX_RlH-KmVu8Y3WrluftijEyQAD/view?usp=drive_link" target="_blank">Pobierz</a></h2>
 	
     <s><p>Aktualizowane (w miare możliwości) na podstawie: <a id="ah" href="http://mzk.koszalin.pl/" target="_blank">mzk.koszalin.pl</a></p></s>
-    <img src="zdj/ets2_20210416_123626_00.jpg" height="350px" style="border:5px solid gray">
-    </center>
-  <iframe src="footerek.html"></iframe>
+    <img class="mzk-photo" src="zdj/ets2_20210416_123626_00.jpg" alt="Zrzut ekranu z dodatku MZK">
+  </main>
+  <iframe class="site-footer-frame" src="footerek.html" title="Stopka strony"></iframe>
+  <script src="snieg.js" defer></script>
   </body>
 </html>
